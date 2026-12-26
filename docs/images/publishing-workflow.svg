@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="426" viewBox="0 0 1120 426" role="img" aria-labelledby="title desc">
+  <title id="title">Post2Site publishing with Laravel</title>
+  <desc id="desc">An AI client uses n2n-post2site to call the Laravel API. Check the working draft, approve a server save, inspect the preview and confirm publication separately.</desc>
+  <rect x="1" y="1" width="1118" height="424" rx="22" fill="#0c1729" stroke="#314661" stroke-width="1.5"/>
+  <text x="36" y="52" fill="#f4f8ff" font-size="29" font-weight="650" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, Microsoft YaHei, sans-serif">Publishing with Laravel</text>
+  <text x="1084" y="51" fill="#bdcbe1" font-size="23" font-weight="550" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, Microsoft YaHei, sans-serif">Post2Site</text>
+  <path d="M32 80H1088" stroke="#314661" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M204 146H372m-9 -8l9 8l-9 8" stroke="#435673" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(152 146)"><circle r="35" fill="#86c6ff" fill-opacity=".09" stroke="#86c6ff" stroke-opacity=".62" stroke-width="1.6"/><path d="M5 -12L12 -5L-5 12L-14 14L-12 5ZM5 -12L8 -15Q10 -17 12 -15L15 -12Q17 -10 15 -8L12 -5M-12 5L-5 12" stroke="#86c6ff" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="152" y="220" fill="#86c6ff" font-size="25" font-weight="650" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, Microsoft YaHei, sans-serif">Check the draft</text>
+  <text x="152" y="264" fill="#f4f8ff" font-size="22" font-weight="400" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, Microsoft YaHei, sans-serif">Validate without</text>
+  <text x="152" y="295" fill="#f4f8ff" font-size="22" font-weight="400" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, Microsoft YaHei, sans-serif">saving to the site.</text>
+  <path d="M476 146H644m-9 -8l9 8l-9 8" stroke="#435673" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(424 146)"><circle r="35" fill="#c3adff" fill-opacity=".09" stroke="#c3adff" stroke-opacity=".62" stroke-width="1.6"/><path d="M-13 -14H3L13 -4V13Q13 15 11 15H-11Q-13 15 -13 13ZM-6 -14V-4H4V-13M-7 15V4H7V15" stroke="#c3adff" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="424" y="220" fill="#c3adff" font-size="25" font-weight="650" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, Microsoft YaHei, sans-serif">Approve saving</text>
+  <text x="424" y="264" fill="#f4f8ff" font-size="22" font-weight="400" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, Microsoft YaHei, sans-serif">Save a draft on</text>
+  <text x="424" y="295" fill="#f4f8ff" font-size="22" font-weight="400" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, Microsoft YaHei, sans-serif">the server.</text>
+  <path d="M748 146H916m-9 -8l9 8l-9 8" stroke="#435673" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(696 146)"><circle r="35" fill="#86c6ff" fill-opacity=".09" stroke="#86c6ff" stroke-opacity=".62" stroke-width="1.6"/><path d="M-18 0Q0 -24 18 0Q0 24 -18 0ZM5 0A5 5 0 1 1 -5 0A5 5 0 1 1 5 0Z" stroke="#86c6ff" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="696" y="220" fill="#86c6ff" font-size="25" font-weight="650" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, Microsoft YaHei, sans-serif">Review the draft</text>
+  <text x="696" y="264" fill="#f4f8ff" font-size="22" font-weight="400" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, Microsoft YaHei, sans-serif">Validate the draft</text>
+  <text x="696" y="295" fill="#f4f8ff" font-size="22" font-weight="400" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, Microsoft YaHei, sans-serif">and open its preview.</text>
+  <g transform="translate(968 146)"><circle r="35" fill="#63e6c2" fill-opacity=".09" stroke="#63e6c2" stroke-opacity=".62" stroke-width="1.6"/><path d="M15 0A15 15 0 1 1 -15 0A15 15 0 1 1 15 0ZM-15 0H15M0 -15Q15 0 0 15Q-15 0 0 -15Z" stroke="#63e6c2" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="968" y="220" fill="#63e6c2" font-size="25" font-weight="650" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, Microsoft YaHei, sans-serif">Approve publishing</text>
+  <text x="968" y="264" fill="#f4f8ff" font-size="22" font-weight="400" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, Microsoft YaHei, sans-serif">Publish through</text>
+  <text x="968" y="295" fill="#f4f8ff" font-size="22" font-weight="400" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, Microsoft YaHei, sans-serif">the site adapter.</text>
+  <path d="M32 338H1088" stroke="#314661" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="105" y="390" fill="#bdcbe1" font-size="22" font-weight="550" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, Microsoft YaHei, sans-serif">AI client</text>
+  <path d="M180 382H250m-9 -8l9 8l-9 8" stroke="#435673" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="395" y="390" fill="#f4f8ff" font-size="22" font-weight="600" text-anchor="middle" font-family="ui-monospace, Consolas, Liberation Mono, monospace">n2n-post2site</text>
+  <path d="M540 382H610m-9 -8l9 8l-9 8" stroke="#435673" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="741" y="390" fill="#f4f8ff" font-size="22" font-weight="600" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, Microsoft YaHei, sans-serif">Laravel Post2Site</text>
+  <path d="M872 382H942m-9 -8l9 8l-9 8" stroke="#435673" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1019" y="390" fill="#bdcbe1" font-size="22" font-weight="550" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Arial, Microsoft YaHei, sans-serif">Adapter</text>
+</svg>

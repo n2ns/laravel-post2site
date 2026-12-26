@@ -1,21 +1,17 @@
 # Laravel Post2Site
 
-[![Packagist version](https://img.shields.io/packagist/v/n2ns/laravel-post2site)](https://packagist.org/packages/n2ns/laravel-post2site)
-[![Packagist downloads](https://img.shields.io/packagist/dt/n2ns/laravel-post2site)](https://packagist.org/packages/n2ns/laravel-post2site)
-[![license](https://img.shields.io/github/license/n2ns/laravel-post2site)](https://github.com/n2ns/laravel-post2site/blob/main/LICENSE)
-[![PHP Version](https://img.shields.io/badge/PHP-%3E%3D%208.2-8892bf.svg)](https://www.php.net)
-[![Laravel Version Support](https://img.shields.io/badge/Laravel-12%20%7C%2013-red)](https://laravel.com)
+Give an AI assistant a way to draft and preview content in your Laravel application. Publishing requires a separate confirmation.
 
-Let an AI assistant prepare, preview, and publish content into your Laravel application, with an explicit confirmation before publishing.
+[![Packagist](https://img.shields.io/packagist/v/n2ns/laravel-post2site?style=flat&label=Packagist&color=007ec6)](https://packagist.org/packages/n2ns/laravel-post2site)
+[![Downloads](https://img.shields.io/packagist/dt/n2ns/laravel-post2site?style=flat&label=Downloads&color=2ea44f)](https://packagist.org/packages/n2ns/laravel-post2site)
+[![License](https://img.shields.io/github/license/n2ns/laravel-post2site?style=flat&label=License&color=64748b)](https://github.com/n2ns/laravel-post2site/blob/main/LICENSE)
+[![Stars](https://img.shields.io/github/stars/n2ns/laravel-post2site?style=flat&label=Stars&color=e3b341&logo=github)](#-star-history)
 
 This is the Laravel backend for the [`n2n-post2site` MCP bridge](https://github.com/n2ns/n2n-post2site). The bridge connects your AI client to this package's authenticated HTTP API. Your application supplies a `Post2SiteAdapter` that maps drafts to its own models and public pages.
 
-```text
-AI client → n2n-post2site (MCP) → Laravel Post2Site (HTTP API)
-                              → your adapter → your database and website
-```
+![An MCP client validates a working draft, gets approval to save it, previews it in Laravel and confirms publication separately](docs/images/publishing-workflow.svg)
 
-The package handles API keys, staged drafts, selected assets, validation envelopes, and publish confirmation. It is not an install-and-go CMS: installing it alone does not create an article model, a publishing adapter, or public pages. There is no default content adapter.
+The package handles API keys, staged drafts, selected assets, validation and publish confirmation. You provide the article model, public routes and publishing adapter.
 
 **Start with [Your first publish](docs/first-publish.md)** to connect a fresh Laravel app, copy a complete text-blog adapter, and publish a real local page. The [runnable example](examples/simple-blog) includes the model, migration, signed preview, and public route; it is separate from the package's default behavior.
 
@@ -48,6 +44,14 @@ In your MCP client's **n2n-post2site server entry**, configure these environment
 ```
 
 These variables configure the Node.js bridge, not Laravel itself. See the [bridge setup instructions](https://github.com/n2ns/n2n-post2site#connect-your-own-website) for the command and client configuration. By default, Laravel authentication uses API keys stored in `post2site_api_keys`. For local fixtures or controlled environments, `POST2SITE_AUTH_DRIVER=static` can be used with `POST2SITE_API_KEY`.
+
+### Verify the connection
+
+Ask your MCP client to read `post2site://capabilities`. The bridge calls `GET /api/v1/mcp/capabilities` with the configured key. Look for `"contract": "post2site-publishing"` and, with the example adapter, `"host_profile": "simple-text-blog"`.
+
+If you get HTTP 401, check the API key in the bridge configuration. If Laravel reports a missing adapter, check `post2site.bindings.adapter`. The [first-publish guide](docs/first-publish.md#3-create-a-key-and-discover-the-content-rules) shows how to test the HTTP endpoint directly.
+
+⭐ If the adapter helps you publish from your own Laravel models, [star Laravel Post2Site on GitHub](https://github.com/n2ns/laravel-post2site).
 
 ## Contract
 
@@ -82,13 +86,17 @@ Drafts and assets:
 - `POST /drafts/{draft_id}/publish`
 - `POST /assets`
 
-Core payload shape:
+Example create request body for the [simple blog](examples/simple-blog). Use a unique slug that matches `target_identifier`.
 
 ```json
 {
   "mode": "create",
-  "target_identifier": "host-resource-identifier",
-  "content_payload": {},
+  "target_identifier": "hello-world",
+  "content_payload": {
+    "title": "Hello world",
+    "slug": "hello-world",
+    "body": "My first local article."
+  },
   "client_metadata": {}
 }
 ```
@@ -146,6 +154,20 @@ composer pint:test
 - [Architecture](docs/architecture.md)
 - [Changelog](CHANGELOG.md)
 - [Contributing](CONTRIBUTING.md)
+
+## More from N2NS Lab
+
+- [n2n-post2site](https://github.com/n2ns/n2n-post2site) — Draft and preview website content through MCP and confirm publication separately.
+- [Laravel Site Stats](https://github.com/n2ns/laravel-site-stats) — Track visits and events for one or more sites in your own Laravel database.
+
+## ⭐ Star History
+
+<a href="https://www.star-history.com/#n2ns/laravel-post2site&amp;Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=n2ns/laravel-post2site&amp;type=Date&amp;theme=dark">
+    <img src="https://api.star-history.com/svg?repos=n2ns/laravel-post2site&amp;type=Date" alt="Laravel Post2Site Star History" width="100%">
+  </picture>
+</a>
 
 ## License
 
